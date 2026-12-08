@@ -1,0 +1,3 @@
+I want to create ontology that makes agentic transformation simpler and more predictable. From the data contracts, generate two separate OWL ontologies. The first one is to capture the concepts present in the contracts. The second is a binding ontology that maps the concept to a specific database table column.  
+
+the goal of having a core concept ontology and binding ontology is to make it a general purpose framework. Also generate a set of questions to measure the competency of the generated ontology. The competency questions will be used to validate changes to the concept ontology and should be executed with every update.
